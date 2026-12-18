@@ -1,0 +1,14 @@
+{
+  "final_rules-yearly": "https://www.federalregister.gov/api/v1/documents/facets/yearly?conditions%5Btype%5D%5B%5D=RULE",
+  "final_rules-monthly": "https://www.federalregister.gov/api/v1/documents/facets/monthly?conditions%5Btype%5D%5B%5D=RULE",
+  "significant_final_rules-yearly": "https://www.federalregister.gov/api/v1/documents/facets/yearly?conditions%5Btype%5D%5B%5D=RULE&conditions%5Bsignificant%5D=1",
+  "significant_final_rules-monthly": "https://www.federalregister.gov/api/v1/documents/facets/monthly?conditions%5Btype%5D%5B%5D=RULE&conditions%5Bsignificant%5D=1",
+  "proposed_rules-yearly": "https://www.federalregister.gov/api/v1/documents/facets/yearly?conditions%5Btype%5D%5B%5D=PRORULE",
+  "proposed_rules-monthly": "https://www.federalregister.gov/api/v1/documents/facets/monthly?conditions%5Btype%5D%5B%5D=PRORULE",
+  "notices-yearly": "https://www.federalregister.gov/api/v1/documents/facets/yearly?conditions%5Btype%5D%5B%5D=NOTICE",
+  "notices-monthly": "https://www.federalregister.gov/api/v1/documents/facets/monthly?conditions%5Btype%5D%5B%5D=NOTICE",
+  "presidential_documents-yearly": "https://www.federalregister.gov/api/v1/documents/facets/yearly?conditions%5Btype%5D%5B%5D=PRESDOCU",
+  "presidential_documents-monthly": "https://www.federalregister.gov/api/v1/documents/facets/monthly?conditions%5Btype%5D%5B%5D=PRESDOCU",
+  "executive_orders-yearly": "https://www.federalregister.gov/api/v1/documents/facets/yearly?conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=executive_order",
+  "executive_orders-monthly": "https://www.federalregister.gov/api/v1/documents/facets/monthly?conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=executive_order"
+}
