@@ -201,19 +201,6 @@
                 "eq": true
               }
             ]
-          },
-          {
-            "type": "dot",
-            "x": "year",
-            "y": "final_rules",
-            "fill": "#111827",
-            "r": 2.5,
-            "filter": [
-              {
-                "field": "complete",
-                "eq": true
-              }
-            ]
           }
         ]
       }
@@ -241,19 +228,6 @@
             "x": "year",
             "y": "executive_orders",
             "stroke": "#111827",
-            "filter": [
-              {
-                "field": "complete",
-                "eq": true
-              }
-            ]
-          },
-          {
-            "type": "dot",
-            "x": "year",
-            "y": "executive_orders",
-            "fill": "#111827",
-            "r": 2.5,
             "filter": [
               {
                 "field": "complete",
