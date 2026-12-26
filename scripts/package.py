@@ -55,7 +55,7 @@ pkg = {
         {
             "name": "final-rules-per-year",
             "title": "The US published fewer final rules in 2025 than in any year since 1995",
-            "description": "Final rules published in the Federal Register each year, 1995 to 2025. 2,441 in 2025, against 4,747 in 1995 and 3,248 in 2024.",
+            "description": "Final rules published in the Federal Register each year since 1995. 2,441 in 2025, against 4,747 in 1995 and 3,248 in 2024.",
             "resourceName": "federal-register-yearly",
             "specType": "plot",
             "spec": {
@@ -69,7 +69,7 @@ pkg = {
         {
             "name": "executive-orders-per-year",
             "title": "239 executive orders were published in 2025, more than in any other year since 1995",
-            "description": "Executive orders published in the Federal Register each year, 1995 to 2025, by publication date. The most before 2025 was 93, in 2021.",
+            "description": "Executive orders published in the Federal Register each year since 1995, by publication date. The most before 2025 was 93, in 2021.",
             "resourceName": "federal-register-yearly",
             "specType": "plot",
             "spec": {
